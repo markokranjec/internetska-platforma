@@ -1,27 +1,27 @@
 <!DOCTYPE html>
 <html lang="hr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vjezba 9 - Video</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vježba 9 - Video</title>
 </head>
-
 <body>
-<h1>Video u HTML5</h1>
-<h2>HTML5 video element</h2>
-<video width="560" height="315" controls preload="metadata" style="max-width:100%">
-    <source src="video.mp4" type="video/mp4">
-    Vas preglednik ne podrzava video. <a href="video.mp4">Preuzmite video.</a>
-</video>
-<p>Primjer: <a href="https://www.w3schools.com/html/html5_video.asp">Big Buck Bunny - W3Schools</a>, film organizacije <a href="https://peach.blender.org/">Blender Foundation</a>.</p>
-<h2>YouTube video preko iframe elementa</h2>
-<iframe width="560" height="315" style="max-width:100%;border:0"
-    src="https://www.youtube.com/embed/aqz-KE-bpKQ" title="Big Buck Bunny - Blender Foundation"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<p>Za YouTube video potrebna je internetska veza. <a href="https://www.youtube.com/watch?v=aqz-KE-bpKQ">Otvori na YouTubeu</a>.</p>
-<footer>
-    Copyright &copy; Marko Kranjec, <a href="https://github.com/markokranjec/internetske-platforme" target="_blank" rel="noopener noreferrer">GitHub</a> &amp; Internetske platforme. All rights reserved.
-</footer>
+    <h1>Video u HTML5</h1>
+    <h2>Video iz lokalne datoteke</h2>
+    <video width="320" height="180" controls>
+        <source src="video.mp4" type="video/mp4">
+        Vaš preglednik ne podržava video element.
+    </video>
+    <p>Video: <a href="https://peach.blender.org/">Big Buck Bunny, Blender Foundation</a>.
+        Kratki isječak preuzet je s <a href="https://www.w3schools.com/html/html5_video.asp">W3Schools</a>.</p>
+    <h2>YouTube video</h2>
+    <iframe width="320" height="180" src="https://www.youtube.com/embed/aqz-KE-bpKQ"
+        title="Big Buck Bunny - Blender Foundation" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p>Za YouTube je potreban internet. <a href="https://www.youtube.com/watch?v=aqz-KE-bpKQ">Otvori video na YouTubeu</a>.</p>
+    <footer>
+        Copyright &copy; Marko Kranjec,
+        <a href="https://github.com/markokranjec/internetske-platforme" target="_blank">GitHub</a>
+        &amp; Internetske platforme. All rights reserved.
+    </footer>
 </body>
 </html>
