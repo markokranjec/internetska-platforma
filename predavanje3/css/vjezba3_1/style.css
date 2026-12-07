@@ -1,0 +1,411 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+header {
+    background-color: white;
+    border: 1px solid #cccccc;
+    margin: 20px;
+    padding: 10px;
+}
+
+.banner img {
+    width: 100%;
+    display: block;
+    border-bottom: 3px solid #ffcc00;
+}
+
+nav {
+    background-color: #333333;
+    padding: 8px;
+    margin-top: 10px;
+}
+
+.main-nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.main-nav li {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    padding: 5px 12px;
+    font-size: 14px;
+}
+
+main {
+    background-color: white;
+    border: 1px solid #cccccc;
+    margin: 0 20px 20px 20px;
+    padding: 10px;
+}
+
+main p {
+    line-height: 1.5;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+footer {
+    text-align: center;
+    font-size: 12px;
+    color: #555555;
+    margin-bottom: 10px;
+}
+
+main h1 {
+    text-align: center;
+    color: blue;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+main h2 {
+    margin-top: 15px;
+    margin-bottom: 8px;
+    color: #333333;
+    font-size: 20px;
+}
+
+.uvod {
+    font-style: italic;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+#osnovan {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    padding: 8px;
+    margin-bottom: 12px;
+}
+
+.vazno {
+    color: green;
+    font-weight: bold;
+}
+
+.lego-link {
+    display: inline-block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    border: 1px solid blue;
+    padding: 5px 10px;
+    color: blue;
+    background-color: #ffffff;
+}
+
+.lego-slika {
+    width: 300px;
+    max-width: 100%;
+    border: 1px solid #cccccc;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.lista-tema {
+    margin-left: 20px;
+    margin-bottom: 10px;
+    list-style-type: square;
+    text-align: left;
+}
+
+.napomena {
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.raspored {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.raspored caption {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+
+.raspored th,
+.raspored td {
+    border: 1px solid #cccccc;
+    padding: 6px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.raspored th {
+    background-color: #fff7cc;
+}
+
+.lego-contact {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+.lego-form .form-row {
+    margin-bottom: 12px;
+}
+
+.lego-form label {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.lego-form input[type="text"],
+.lego-form input[type="email"],
+.lego-form select,
+.lego-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.lego-form .option label {
+    display: inline;
+}
+
+.lego-form input:enabled,
+.lego-form select:enabled,
+.lego-form textarea:enabled {
+    background-color: #ffffff;
+}
+
+.lego-form input:focus,
+.lego-form select:focus,
+.lego-form textarea:focus {
+    border-color: #007bff;
+    background-color: #eef6ff;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.lego-form input[type="checkbox"]:checked + label,
+.lego-form input[type="radio"]:checked + label {
+    font-weight: 700;
+    color: #1a7f1a;
+}
+
+.lego-form input:disabled {
+    background-color: #eeeeee;
+    color: #666666;
+    cursor: not-allowed;
+}
+
+.btn-send {
+    padding: 0.6rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #237b36;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-send:hover {
+    background-color: #18632a;
+}
+
+.main-nav a {
+    display: inline-block;
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.main-nav a:visited {
+    color: #fff7cc;
+}
+
+.main-nav a[href*="galer"],
+.main-nav a[href*="gallery"] {
+    border-color: #ffcc00;
+}
+
+.main-nav a[href^="https://"][target="_blank"] {
+    background-color: #4a4a4a;
+}
+
+.main-nav a[target]::after {
+    content: " ↗";
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+    background-color: #555555;
+    outline: 2px solid #ffffff;
+}
+
+.main-nav a:active {
+    transform: scale(0.97);
+}
+
+.lego-gallery {
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+.gallery-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.gallery-row img {
+    width: 30%;
+    align-self: center;
+    border: 4px solid #cccccc;
+    box-sizing: border-box;
+}
+
+.lego-gallery img[src$=".jpg"] {
+    border-radius: 8px;
+}
+
+.gallery-row img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.gallery-row img[data-set="city"] {
+    border-color: steelblue;
+}
+
+.gallery-row img[data-set="technic"] {
+    border-color: darkorange;
+}
+
+.gallery-row img[data-set="friends"] {
+    border-color: deeppink;
+}
+
+:root {
+    --color-primary: #0069d9;
+    --color-primary-dark: #004c9e;
+    --color-accent: #ffcc00;
+    --color-background: #f0f0f0;
+    --color-surface: #ffffff;
+    --color-text: #333333;
+    --color-border: #cccccc;
+}
+
+body {
+    font-family: "Roboto", Arial, sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+
+h1,
+h2 {
+    font-family: "Lobster", Georgia, serif;
+}
+
+header,
+main {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+    padding: 16px;
+}
+
+main h1 {
+    color: var(--color-primary);
+}
+
+nav,
+.main-nav a {
+    background-color: var(--color-text);
+}
+
+.banner img {
+    border-color: var(--color-accent);
+}
+
+.section-header {
+    border-bottom: 2px solid var(--color-accent);
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+}
+
+#osnovan {
+    background-color: var(--color-surface);
+    border: 2px solid var(--color-accent);
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+}
+
+.lego-link {
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+    border-radius: 4px;
+    padding: 8px 16px;
+    margin: 10px 0;
+}
+
+.lego-slika {
+    padding: 4px;
+    border: 2px solid var(--color-border);
+    box-sizing: border-box;
+}
+
+.raspored {
+    margin: 16px 0;
+}
+
+.lego-contact {
+    background-color: var(--color-surface);
+    border: 2px solid var(--color-border);
+    border-radius: 8px;
+    margin: 20px auto;
+    padding: 24px;
+}
+
+.lego-form .form-row {
+    margin-bottom: 16px;
+}
+
+.lego-form input[type="text"],
+.lego-form input[type="email"],
+.lego-form select,
+.lego-form textarea {
+    border-width: 2px;
+}
+
+.btn-send {
+    background-color: var(--color-primary);
+}
+
+.btn-send:hover {
+    background-color: var(--color-primary-dark);
+}
+
+.lego-gallery {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 20px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+}

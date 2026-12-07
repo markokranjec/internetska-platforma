@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Studentski projekt o igrama iz LEGO Harry Potter Collection.">
+    <title>Kontakt | LEGO Harry Potter</title>
+    <link rel="icon" href="slike/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="slike/favicon.png" type="image/png" sizes="32x32">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="wordmark" href="index.html">
+                <span>LEGO HARRY POTTER</span>
+                <span class="wordmark-bottom">COLLECTION</span>
+            </a>
+            <nav aria-label="Glavna navigacija">
+                <ul>
+                    <li><a href="index.html">Početna</a></li>
+                    <li><a href="index.html#kolekcija">O igri</a></li>
+                    <li><a href="galerija.html">Galerija</a></li>
+                    <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+                </ul>
+            </nav>
+            <p class="project-label">Studentski projekt</p>
+        </div>
+    </header>
+    <main id="sadrzaj" class="wrap section contact-layout" tabindex="-1">
+        <section>
+            <p class="eyebrow">Kontakt</p>
+            <h1>Tvoja sljedeća<br><em>čarolija.</em></h1>
+            <p>Koji bi dio ovog svijeta pretvorio u vlastitu web-stranicu? Opiši temu i ideju za njezin izgled.</p>
+            <img class="poster" src="slike/naslov-igre.png" width="213" height="320" alt="Naslovnica LEGO Harry Potter Collection">
+            <p>Hogwarts, čarolije ili nova galerija? Dobra stranica počinje jasnom idejom.</p>
+            <p>Demonstracijski obrazac za nastavu. Podaci se ne šalju niti spremaju. Koristi izmišljene podatke.</p>
+        </section>
+        <section class="contact-card">
+            <h2>Predloži temu</h2>
+            <form action="hvala.html" method="get">
+                <p>
+                    <label for="ime">Ime *</label>
+                    <input id="ime" type="text" required>
+                </p>
+                <p>
+                    <label for="email">E-mail *</label>
+                    <input id="email" type="email" required>
+                </p>
+                <p>
+                    <label for="tema">Tema stranice</label>
+                    <select id="tema">
+                        <option value="">Odaberi temu</option>
+                        <option value="hogwarts">Hogwarts</option>
+                        <option value="carolije">Čarolije</option>
+                        <option value="likovi">Likovi</option>
+                        <option value="galerija">Galerija</option>
+                    </select>
+                </p>
+                <fieldset>
+                    <legend>Koji dio kolekcije biraš?</legend>
+                    <input type="radio" id="prvi" name="razdoblje" value="1-4" checked>
+                    <label for="prvi">Years 1–4</label><br>
+                    <input type="radio" id="drugi" name="razdoblje" value="5-7">
+                    <label for="drugi">Years 5–7</label>
+                </fieldset>
+                <p>
+                    <label for="ideja">Tvoja ideja *</label>
+                    <textarea id="ideja" rows="5" minlength="10" maxlength="1000" required></textarea>
+                </p>
+                <p>
+                    <input type="checkbox" id="novosti">
+                    <label for="novosti">Želim pratiti nove studentske projekte (demo).</label>
+                </p>
+                <button type="submit" class="button">Provjeri obrazac</button>
+                <p>Preglednik provjerava unos. Slijedi demonstracijska završna stranica.</p>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <p><strong>LEGO Harry Potter.</strong><br>Čarobnjački svijet. Ispričan kockicama.</p>
+                <p><a href="galerija.html">Galerija</a> · <a href="kontakt.html">Kontakt</a> · <a href="https://warnerbrosgames.com/game/LEGO-harry-potter-collection" target="_blank" rel="noopener">WB Games</a></p>
+            </div>
+            <p>Izradio: Alen Šimec, PhD, uz pomoć AI-ja. Primjer za studente.</p>
+            <p>Neslužbeni studentski projekt iz HTML-a i CSS-a.</p>
+            <p>Banner: dostavljeni promotivni materijal. Snimke igre: WB Games. LEGO i Harry Potter pripadaju svojim nositeljima prava.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,229 @@
+:root {
+    --bg: #0b0d19;
+    --surface: #121624;
+    --surface-light: #1a2031;
+    --gold: #e3c181;
+    --text: #f5f0e7;
+    --muted: #b8bdcb;
+    --line: #30364a;
+    --focus: #bba3ff;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-padding-top: 110px; }
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.7 Arial, Helvetica, sans-serif;
+}
+
+h1, h2, h3, .wordmark {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+    line-height: 1.1;
+}
+
+h1 { font-size: clamp(2.9rem, 5.6vw, 5.2rem); }
+h2 { font-size: clamp(1.8rem, 3.5vw, 3.1rem); }
+h3 { font-size: 1.5rem; }
+h1 em, a { color: var(--gold); }
+a:hover { color: var(--text); }
+
+:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.wrap {
+    width: calc(100% - 64px);
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.skip-link {
+    position: absolute;
+    z-index: 2;
+    background-color: var(--surface);
+    padding: 8px 12px;
+    transform: translateY(-150%);
+}
+
+.skip-link:focus { transform: translateY(0); }
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: var(--bg);
+    border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 92px;
+    gap: 20px;
+}
+
+.wordmark, nav a {
+    color: var(--text);
+    text-decoration: none;
+}
+
+.wordmark-bottom {
+    display: block;
+    color: var(--gold);
+    font: 0.75rem Arial, sans-serif;
+    letter-spacing: 0.3em;
+    margin-top: 4px;
+}
+
+nav ul, .actions, .footer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    border-bottom: 2px solid transparent;
+    padding: 4px 0;
+}
+
+nav a:hover, nav a[aria-current="page"] {
+    color: var(--gold);
+    border-color: var(--gold);
+}
+
+.project-label, .site-footer { color: var(--muted); }
+
+.hero-banner {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.section { padding: 80px 0; }
+.collection { background-color: var(--surface); }
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 14px;
+    letter-spacing: 0.12em;
+}
+
+.intro, .contact-layout, .chapter-grid, .scene-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.intro, .contact-layout { gap: 90px; }
+.intro { align-items: center; }
+.chapter-grid, .scene-grid { margin-top: 24px; }
+
+.chapter-card, .contact-card {
+    background-color: var(--surface-light);
+    border: 1px solid var(--line);
+}
+
+.chapter-copy, .contact-card { padding: 24px; }
+.scene-card { margin: 0; }
+
+.callout {
+    background: linear-gradient(110deg, var(--surface), #211833);
+}
+
+.button {
+    display: inline-block;
+    border: 1px solid var(--gold);
+    background-color: var(--gold);
+    color: var(--bg);
+    font: inherit;
+    text-decoration: none;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: var(--text);
+    color: var(--bg);
+}
+
+.table-wrap { overflow-x: auto; }
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+caption { text-align: left; }
+
+td, th {
+    border: 1px solid var(--line);
+    padding: 8px;
+    text-align: left;
+}
+
+.poster { width: 145px; }
+
+input[type="text"], input[type="email"], select, textarea {
+    display: block;
+    width: 100%;
+    color: var(--text);
+    background-color: var(--bg);
+    border: 1px solid var(--muted);
+    padding: 8px;
+    font: inherit;
+}
+
+fieldset { border: 1px solid var(--muted); }
+
+.site-footer {
+    background-color: #080a13;
+    border-top: 1px solid var(--line);
+    padding: 24px 0;
+    font-size: 0.9rem;
+}
+
+.footer-grid { justify-content: space-between; }
+
+@media (max-width: 1000px) {
+    .project-label { display: none; }
+    .intro, .contact-layout { gap: 40px; }
+}
+
+@media (max-width: 760px) {
+    html { scroll-padding-top: 125px; }
+    .wrap { width: calc(100% - 36px); }
+    .section { padding: 48px 0; }
+    .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding: 12px 0;
+    }
+    .intro, .contact-layout { grid-template-columns: 1fr; }
+    .intro { gap: 16px; }
+}
+
+@media (max-width: 560px) {
+    .chapter-grid, .scene-grid { grid-template-columns: 1fr; }
+}

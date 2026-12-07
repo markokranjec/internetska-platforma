@@ -1,0 +1,37 @@
+body {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 16px;
+    background: #101020;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+header, footer {
+    text-align: center;
+    padding: 16px;
+}
+nav a {
+    display: inline-block;
+    margin: 6px;
+}
+a, h1, h2, h3 {
+    color: #e4bd5e;
+}
+img {
+    width: 100%;
+}
+.red {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+td, th {
+    padding: 6px;
+    border: 1px solid #e4bd5e;
+}
+label {
+    display: block;
+}
+@media (max-width: 600px) {
+    .red { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vježba 11 - HTML forme</title>
+    <style>
+        form { max-width: 290px; font-family: Arial, sans-serif; }
+        label { display: block; font-weight: bold; }
+        input[type="text"], input[type="email"] {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        input[type="radio"] + label { display: inline; font-weight: normal; }
+        input[type="submit"], input[type="reset"] {
+            padding: 7px 12px;
+            background-color: white;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <form action="index.html" method="get">
+        <p>
+            <label for="firstname">Ime:</label>
+            <input type="text" id="firstname" name="firstname">
+        </p>
+        <p>
+            <label for="lastname">Prezime:</label>
+            <input type="text" id="lastname" name="lastname">
+        </p>
+        <p>
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email">
+        </p>
+        <p>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Muško</label><br>
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Žensko</label>
+        </p>
+        <input type="submit" value="Pošalji">
+        <input type="reset" value="Poništi">
+    </form>
+</body>
+</html>
